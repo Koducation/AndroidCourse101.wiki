@@ -4,4 +4,4 @@ In this course, we will learn how to develop a modern android app from scratch. 
 
 I am planning to record videos on youtube about lessons. Keep watching this repo.
 
-[](https://raw.githubusercontent.com/Koducation/AndroidCourse101/master/art/course_cover.png)
+![](https://raw.githubusercontent.com/Koducation/AndroidCourse101/master/art/course_cover.png)
