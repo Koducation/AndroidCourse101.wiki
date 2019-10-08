@@ -50,4 +50,6 @@ In `FavoriteFragment`, we have only FavoriteRadioRecyclerView to show favorited 
 
 [Branch Lesson 0](https://github.com/Koducation/AndroidCourse101/tree/lesson-0-skeleton-ui)
 
+## Lesson Video
 
+* _**Will be available on youtube soon.**_
