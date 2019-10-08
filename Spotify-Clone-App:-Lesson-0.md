@@ -37,5 +37,17 @@ In `FavoriteFragment`, we have only FavoriteRadioRecyclerView to show favorited 
 
 **Exo Player 2:** We need to play radios efficiently. Exo Player 2 supports tons of format when it comes to media playing. Exo Player 2 will do creating media sources, play/pause operation for us.
 
+## Required Resources
+* [Colors](https://github.com/Koducation/AndroidCourse101/blob/lesson-0-skeleton-ui/app/src/main/res/values/colors.xml)
+* [Dimens](https://github.com/Koducation/AndroidCourse101/blob/lesson-0-skeleton-ui/app/src/main/res/values/dimens.xml)
+* [Drawables](https://github.com/Koducation/AndroidCourse101/tree/lesson-0-skeleton-ui/app/src/main/res/drawable)
+
+## Dependencies
+
+`implementation 'com.google.android.material:material:1.1.0-alpha10'`
+
+## Source Code
+
+[Branch Lesson 0](https://github.com/Koducation/AndroidCourse101/tree/lesson-0-skeleton-ui)
 
 
