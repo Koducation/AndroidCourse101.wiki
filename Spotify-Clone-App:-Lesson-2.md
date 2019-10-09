@@ -12,6 +12,10 @@ In this lecture, we will
 * [Resource.kt](https://github.com/Koducation/AndroidCourse101/blob/lesson-2-rxjava-retrofit/app/src/main/java/com/koducation/androidcourse101/data/Resource.kt)
 * [Status.kt](https://github.com/Koducation/AndroidCourse101/blob/lesson-2-rxjava-retrofit/app/src/main/java/com/koducation/androidcourse101/data/Status.kt)
 
+## Useful Links
+
+* [RxMarbles](https://rxmarbles.com/)
+
 ## Dependencies 
 
 ```groovy
