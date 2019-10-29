@@ -4,7 +4,7 @@ In this lesson, we will learn
 * Dependency Injection Basics
 * [Dagger 2](https://dagger.dev/) Basics
 
-## We will learn
+## We will learn
 * @Component annotation in Dagger 2
 * @Module annotation in Dagger 2
 * @Inject annotation in Dagger 2
