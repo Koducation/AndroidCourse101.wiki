@@ -52,4 +52,4 @@ In `FavoriteFragment`, we have only FavoriteRadioRecyclerView to show favorited 
 
 ## Lesson Video
 
-* _**Will be available on [youtube](http://bit.ly/2MwvAUy) soon.**_
+* [Lesson Video](https://www.youtube.com/watch?v=uH45x0Yakao)
