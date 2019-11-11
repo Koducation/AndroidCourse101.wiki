@@ -30,4 +30,4 @@ implementation 'com.squareup.retrofit2:adapter-rxjava2:2.5.0'
 
 ## Lesson Video
 
-* **Will be available on [youtube](http://bit.ly/2MwvAUy) soon.**
+[Lesson Video](https://www.youtube.com/watch?v=MaRPcpPs53g)
