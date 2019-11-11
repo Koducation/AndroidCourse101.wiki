@@ -28,6 +28,6 @@ implementation 'com.squareup.retrofit2:converter-gson:2.6.1'
 
 ## Lesson Video
 
-* **Will be available on [youtube](http://bit.ly/2MwvAUy) soon.**
+[Lesson Video](https://www.youtube.com/watch?v=FnjdbcewRBA)
 
 
